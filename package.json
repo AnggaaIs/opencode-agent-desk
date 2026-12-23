@@ -1,0 +1,51 @@
+{
+  "name": "opencode-agent-desk",
+  "version": "0.1.0",
+  "description": "A session and subagent activity dashboard for the OpenCode TUI.",
+  "license": "MIT",
+  "author": "AnggaaIs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AnggaaIs/opencode-agent-desk.git"
+  },
+  "homepage": "https://github.com/AnggaaIs/opencode-agent-desk#readme",
+  "bugs": {
+    "url": "https://github.com/AnggaaIs/opencode-agent-desk/issues"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tui",
+    "agent-dashboard"
+  ],
+  "type": "module",
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "exports": {
+    "./tui": "./src/tui.tsx"
+  },
+  "scripts": {
+    "typecheck": "tsc --project tsconfig.json",
+    "prepare": "husky",
+    "prepublishOnly": "npm run typecheck"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.6.7"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.9.18 <1",
+    "@opentui/solid": ">=0.9.18 <1",
+    "solid-js": ">=1.9.17 <2"
+  },
+  "devDependencies": {
+    "@opentui/core": "^0.9.19",
+    "@opentui/solid": "^0.9.19",
+    "husky": "^9.1.7",
+    "solid-js": "1.9.17",
+    "typescript": "^6.0.2"
+  }
+}
